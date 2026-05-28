@@ -2,7 +2,7 @@
 
 Automated end-to-end UI tests for [SauceDemo](https://www.saucedemo.com/), built with **C# · Playwright · NUnit** and structured using the **Page Object Model** pattern.
 
-[![Playwright Tests](https://github.com/<YOUR-USERNAME>/<YOUR-REPO>/actions/workflows/ci.yml/badge.svg)](https://github.com/<YOUR-USERNAME>/<YOUR-REPO>/actions/workflows/ci.yml)
+[![Playwright Tests](https://github.com/AnaStacyM/saucedemo-qa-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/AnaStacyM/saucedemo-qa-automation/actions/workflows/ci.yml)
 
 ---
 
@@ -80,8 +80,8 @@ README.md
 ### 1. Clone and restore
 
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/<YOUR-REPO>.git
-cd <YOUR-REPO>
+git clone https://github.com/AnaStacyM/saucedemo-qa-automation.git
+cd saucedemo-qa-automation
 dotnet restore
 ```
 
